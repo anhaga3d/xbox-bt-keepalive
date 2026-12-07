@@ -1,0 +1,13 @@
+[Unit]
+Description=Xbox controller Bluetooth LE keep-alive (stops idle disconnects on some adapters)
+
+[Service]
+# Arguments: INTERVAL_SECONDS [IDLE_MINUTES]
+# Add an IDLE_MINUTES value (e.g. "2 10") to pause the keep-alive after that
+# many minutes without input, so the controller powers off sooner.
+ExecStart=/usr/bin/python3 -I -u %h/.local/bin/xbox-bt-keepalive.py 2
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
