@@ -1,5 +1,7 @@
 # xbox-bt-keepalive
 
+Yes this is a Claude fix. It works for me so hopefully it can work for someone else - Anhaga3D
+
 A small user service that stops **Xbox Wireless Controllers disconnecting over Bluetooth on Linux** when they're used with some Bluetooth adapters, notably **Realtek RTL8761BU** USB dongles such as the TP-Link UB500.
 
 It's a workaround, not a fix: it doesn't touch drivers or firmware and needs no root.
